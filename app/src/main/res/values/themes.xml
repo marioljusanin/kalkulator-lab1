@@ -1,0 +1,19 @@
+<resources>
+
+    <!-- Vaša tema ostaje ovdje kako je bila -->
+    <style name="Theme.KalkLab1" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+    </style>
+
+    <!-- OVDJE IDE NAŠ STYLE -->
+    <style name="CalcButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">70dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+
+</resources>
